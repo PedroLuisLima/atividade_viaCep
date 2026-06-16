@@ -1,4 +1,4 @@
-import { ViaCepResponse } from "../types/viaCepResponse";
+import type { ViaCepResponse } from "../types/viaCepResponse";
 
 export async function buscarCep(
   cep: string
